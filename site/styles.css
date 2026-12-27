@@ -1,0 +1,212 @@
+/* ===== General ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Verdana, Geneva, sans-serif;
+    background-color: #f0f2f5;
+    color: #1a1a1a;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+#myAddress {
+    font-style: normal;
+    line-height: 1.8;
+    font-size: 15px;
+    color: #001aff;   
+}
+
+#myAddress a {
+    color: #000000;   
+}
+
+/* ===== Header ===== */
+header {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    padding: 30px 25px 15px;
+    color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Personal information */
+.profile-container {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+#profile-photo {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 4px solid #ffffff;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+#myAddress {
+    font-style: normal;      /* step 21 */
+    line-height: 1.8;        /* step 21 */
+    font-size: 15px;
+}
+
+#myAddress h2 {
+    color: #ffffff;          /* step 22 */
+    margin-bottom: 12px;     /* step 22 */
+    font-size: 24px;
+    letter-spacing: 0.5px;
+}
+
+#myAddress a {
+    color: #b8d4ff;
+    text-decoration: none;
+}
+
+#myAddress a:hover {
+    text-decoration: underline;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    margin: 20px auto;
+    max-width: 900px;
+}
+
+/* ===== Navigation ===== */
+.main-navigation {
+    text-align: center;      /* step 23 */
+    font-size: 20px;         /* step 23 */
+    padding: 12px 0 18px;    /* step 23 */
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.main-navigation a {
+    color: #ffffff;                    /* step 24 */
+    text-decoration: none;             /* step 24 */
+    margin: 0 6px;                     /* step 24 */
+    font-weight: 600;                  /* step 24 */
+    padding: 8px 18px;
+    border-radius: 8px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.main-navigation a:hover {
+    background-color: #69eef3;         /* step 25 */
+    color: #1e3c72;
+}
+
+/* ===== Main content ===== */
+main {
+    width: 100%;
+    max-width: 900px;        /* was 400px — too narrow */
+    margin: 30px auto;       /* step 26 */
+    padding: 0 15px;
+}
+
+/* ===== Sections ===== */
+section {
+    background-color: #ffffff;            /* step 27 */
+    padding: 25px 30px;                   /* step 27 */
+    margin-bottom: 25px;                  /* step 27 */
+    border-radius: 8px;                   /* step 27 */
+    border-left: 4px solid #3498db;       /* step 27 */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Section headings ===== */
+.highlighted {
+    color: #1e3c72;                       /* step 28 */
+    border-bottom: 2px solid #3498db;     /* step 28 */
+    padding-bottom: 8px;                  /* step 28 */
+    margin-top: 0;
+}
+
+/* ===== Lists ===== */
+ul, ol {
+    line-height: 1.9;                     /* step 29 */
+}
+
+ul ul {
+    line-height: 1.7;
+    margin-top: 4px;
+}
+
+/* ===== Tables ===== */
+table, td, th {
+    border: 1px solid #a0a0a0;
+    border-collapse: collapse;
+    margin-left: 0;
+    padding: 10px 14px;
+    width: 100%;
+}
+
+th {
+    background-color: #1e3c72;
+    color: #ffffff;
+    text-align: left;
+    font-weight: 600;
+}
+
+tr:nth-child(even) {
+    background-color: #f4f6f9;
+}
+
+tr:hover {
+    background-color: #e8f4fd;
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: #1e3c72;            /* step 30 */
+    color: #ffffff;                        /* step 30 */
+    text-align: center;                    /* step 30 */
+    padding: 20px 15px;                    /* step 30 */
+    margin-top: 40px;                      /* step 30 */
+}
+
+footer p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+footer span {
+    color: #ffd166 !important;             /* override inline #800000 for contrast */
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+    .profile-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .main-navigation {
+        font-size: 16px;
+    }
+
+    .main-navigation a {
+        margin: 0 2px;
+        padding: 6px 10px;
+    }
+
+    section {
+        padding: 18px;
+    }
+}
